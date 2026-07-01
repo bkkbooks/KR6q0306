@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6q0306/x/v1/juan/0
+seq: 0
+front:
+  text: 無文南游入浙余初納交於中川暨登諸老門電激雷厲眼中無佛祖矣別二十年先余而逝閲三會語廬山之雲飛揚東湖之水漫汗無文之舌猶在就中有不在舌頭上一句子請於是録著一隻眼癸酉秋仲頴拜手道本無言因言顯道無文和尚不啓口不動舌三轉法輪言滿天下其嗣康上人不為父隱而訐露之此話既行俾豫著語豫曰若謂無文有語是謗無文若謂無文無語口業見在閲者於斯著眼則此録皆為剩語矣咸淳九年冬靈隱虗舟普度跋無文和尚語録目録序初住饒州薦福禪寺語録南康軍廬山開先華藏禪寺語録再住饒州薦福寺語録小佛事讚偈頌題跋附
+  hash: sha256:5c62e25c5928fa77bc475eb45563c24ad4c7da937bdc22bc6a82b319c43c1811
+  markers:
+  - {type: 序, offset: 0, content: No. 1372-A, id: KR6q0306_X_000-mulu-1, level: '1'}
+  - {type: 其他, offset: 179, content: 無文和尚語錄目錄, id: KR6q0306_X_000-mulu-2, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無文道燦禪師語錄
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1372.xml
+    old_id: X69n1372
+hash: sha256:d5b51e81f6b78c11da979c60ba73c064b95b169d707d7edac176cfc3edc420bf

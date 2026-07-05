@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0306_000.yaml, hash: 'sha256:d5b51e81f6b78c11da979c60ba73c064b95b169d707d7edac176cfc3edc420bf'}
-  - {seq: 1, filename: KR6q0306_001.yaml, hash: 'sha256:8c6cc8b21fc9a523399e48cc60d99d7c7a0dc6683fee6691cd5583de2beb456a'}
+  - {seq: 0, filename: KR6q0306_000.yaml, hash: 'sha256:9234917ba1241e2e5f5edd4a5052e5db4ffa1e2e17b7944da90c5c705c4f2daa'}
+  - {seq: 1, filename: KR6q0306_001.yaml, hash: 'sha256:df71fe9b6775ecf03c9e9678b247e7083f4c3b8284c2324ebed497d9fa6637ce'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0306_000.markers.yaml, hash: 'sha256:eed8771e2a9ff2f71387df1f9c41945bc7cb202cf031cac2d340d413d4d25e83'}
-  - {seq: 1, role: markers, filename: assets/KR6q0306_001.markers.yaml, hash: 'sha256:ad99145204a27c58ac95abec7db5d3985ff2856a81037a6c1377cbf5efe03a22'}
+  - {seq: 0, role: markers, filename: assets/KR6q0306_000.markers.yaml, hash: 'sha256:5c6dda917f24069b70fb31af9c08ae042f382579d3ec35e69fdae30caa18e176'}
+  - {seq: 1, role: markers, filename: assets/KR6q0306_001.markers.yaml, hash: 'sha256:b95fe658ba5608550ed7779b9d5e3648c3377dc3edc74ca753eac4447c4d3c27'}
 table_of_contents:
 - ref:
     seq: 0
@@ -687,7 +687,4 @@ table_of_contents:
   label: 䟦大慧回大禪杼山長老書
   type: mulu
   level: 1
-hash: sha256:422901c3b583d097981235088bde44ef31cdf82611f4667080e281eb3358d21b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f254beaae104d1f58ccb85c33a80514236baf9309578962a22485dd4f14f3353

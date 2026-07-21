@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0306_000.yaml, hash: 'sha256:7cbd9cbaca86692505eeff07dd53ad9106e2f442434d7c48ef52451c4443645a'}
+  - {seq: 0, filename: KR6q0306_000.yaml, hash: 'sha256:e791d87312612bd655bcd25b4d57402a1d91a4039f1167dae2b89e6ed6791ce6'}
   - {seq: 1, filename: KR6q0306_001.yaml, hash: 'sha256:d2f541844dcf6ebbcce7fd8adc5596e40c33220e977dc9e62eaa9e986df26704'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0306_000.markers.yaml, hash: 'sha256:c59a437aacc3a6ecd0c988c91e4802372ac1bc654374046ffb2bed9ef7e5d763'}
+  - {seq: 0, role: markers, filename: assets/KR6q0306_000.markers.yaml, hash: 'sha256:6a4a6b85e0aaa6229b3ccbb1b014a21a808902bd0e7988d317c68a542d1118ac'}
   - {seq: 1, role: markers, filename: assets/KR6q0306_001.markers.yaml, hash: 'sha256:b7c160ed0b60a1da26755e380aefb7a0b88ba87a5292810e163212d4244b5778'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0306_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1372-A
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0306_X_000-mulu-2
     span:
-    - front
+    - body
     - 179
     - 179
   label: 無文和尚語錄目錄
@@ -687,7 +687,7 @@ table_of_contents:
   label: 䟦大慧回大禪杼山長老書
   type: mulu
   level: 1
-hash: sha256:c0d835f4ef47ec52dee8271c433adb6539f4d5fe97fbcbf0bce7f9ac5a1826ca
+hash: sha256:2c4d260ed7250d474df3c6e058a262fa90d2fb752df46d35bea38409bb7f23f0
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
